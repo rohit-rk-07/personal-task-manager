@@ -7,7 +7,12 @@
 body {
     width: 100vw;
     /* height: 100vh; */
-    background-color: #AAAAAA;
+    /* background-color: #AAAAAA; */
+    background-color: #F9F7F7;
+}
+
+i{
+    font-size: 20px;
 }
 
 #root {
@@ -27,63 +32,94 @@ body {
     font-size: 1rem;
     font-weight: 500;
     border-radius: 8px;
-    border: 2px solid #000;
+    /* border: 2px solid #000; */
     cursor: pointer;
     font-family: "Fira Code", monospace;
 }
 
 .app{
-    background-color: #C6C6C6;
+    /* background-color: #DBE2EF; */
+    /* background: #3F72AF; */
+    background-image: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     row-gap: 2rem;
-    border: 1px solid #999;
-    border-radius: 15px;
+    /* border: 1px solid #999; */
+    /* border-radius: 15px; */
     width: 60%;
     padding: 1rem;
 
 }
 
 .nav-bar{
-    background-color: #fff;
+    /* background-color: #fff; */
+    background: linear-gradient(135deg, #f3f6fa 0%, #e7edf6 100%);
     padding: 20px 20px;
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
-    gap: 8rem;
-    border: 1px solid #999;
-    border-radius: 11px;
+    justify-content: space-around;
+    gap: 2rem;
+    border: 1px solid #b1c3d5;
+    border-radius: 17px;
     width: 100%;
 } 
 
 .nav-link{
     text-decoration: none;
-    color: #000;
+    /* color: #000; */
     font-size: 1.2rem;
     font-weight: 600;
+    /* background-color: #3F72AF; */
+    background: #3F72AF;
+    background: linear-gradient(357deg, rgba(63, 114, 175, 1) 0%, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 100%);
+    border-radius: 10px;
+    padding: 10px 10px;
+    color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-link1 {
+    width: 50%;
+}
+
+.nav-link2 {
+    width: 50%;
+}
+
+.nav-title-icon{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
 }
 
 #home {
     width: 100%;
-    background-color: #E3E3E3;
+    /* background-color: #E3E3E3; */
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border: 1px solid #999;
-    border-radius: 11px;
+    /* border: 1px solid #999; */
+    /* border-radius: 11px; */
     padding: 1rem;
 }
 
 .task-form {
     width: 100%;
-    border: 1px solid #999;
+    border: 1px solid #b1c3d5;
     padding: 1.2rem 1.5rem; 
-    border-radius: 9px;
-    background-color: #fff;
+    border-radius: 17px;
+    /* border: 2px solid #a3b0ba; */
+    /* background-color: #fff; */
+    background: linear-gradient(135deg, #f3f6fa 0%, #e7edf6 100%);
 }
 
 .task-form form {
@@ -98,16 +134,19 @@ body {
     padding: 5px 70px;
     outline: none;
     border: none;
-    border-bottom: 2px solid #777;
+    /* border-bottom: 2px solid #777; */
+    border-radius: 9px;
+    border: 2px solid #a3b0ba;
     transition: border-color 0.3s ease;
+    font-family: "Fira Code", monospace;
 }
 
 #text:focus{
-    border-bottom: 2px solid #3498db;
+    border: 2px solid #3498db;
 }
 
 #text::before{
-    border-bottom: 2px solid #000;
+    border: 2px solid #000;
 }
 
 #priority-dropdown{
@@ -116,7 +155,7 @@ body {
     font-size: 0.9rem;
     font-weight: 500;
     border-radius: 9px;
-    border: 2px solid #555;
+    border: 2px solid #a3b0ba;
 }
 
 #due-date {
@@ -124,24 +163,77 @@ body {
     font-size: 0.9rem;
     font-weight: 500;
     border-radius: 9px;
-    border: 2px solid #555;
+    border: 2px solid #a3b0ba;
     font-family: "Fira Code", monospace;
+}
+
+#submit-btn {
+    width: 6rem;
+    color: #fff;
+    background: linear-gradient(357deg, rgba(63, 114, 175, 1) 0%, rgba(9, 9, 121, 1) 0%, rgba(0, 212, 255, 1) 100%);
+    border: 2px solid #a3b0ba;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#submit-btn i {
+    font-size: 14px;
 }
 
 .task-card {
     width: 100%;
-    padding-top: 1rem;
-    /* padding: 1rem 0rem; */
+    padding-top: 6px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    background: linear-gradient(135deg, #f3f6fa 0%, #e7edf6 100%100%);
+    border-radius: 17px;
+    margin-top: 6px;
+    padding: 10px 10px;
+}
+
+.task-card-title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1px 15px;
+}
+
+.task-card-title-icon{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.task-card-title-icon h3{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.task-card-title-icon i{
+    font-size: 18px;
+    /* color: #3F72AF; */
+    color: #0B66D6;
 }
 
 #un-list {
-    background-color: #fff;
-    border: 1px solid #999;
+    /* background-color: #fff; */
+    /* background: linear-gradient(135deg, #f3f6fa 0%, #e7edf6 100%100%); */
+    /* border: 1px solid #a3b0ba; */
     display: flex;
     flex-direction: column;
     justify-content: start;
-    padding: 10px;
-    border-radius: 9px;
+    /* padding: 10px; */
+    /* border-radius: 17px; */
+}
+
+#un-list::-webkit-scrollbar{
+    display: none;
 }
 
 .task-card li {
@@ -273,12 +365,18 @@ body {
     gap: 20px;
 }
 
+#completed-container {
+    width: 100%;
+    background-color: #E3E3E3;
+    border: 1px solid #999;
+    border-radius: 11px;
+}
+
 #completed {
     background-color: #fff;
     border: 1px solid #999;
     border-radius: 11px;
     /* padding: 1rem; */
-    width: 100%;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -331,7 +429,18 @@ body {
 
     .app {
         width: 100%;
-        row-gap: 1rem;
+        row-gap: 1px;
+        padding: 0;
+    }
+
+    .nav-bar {
+        padding: 10px 13px;
+        margin: 0.5rem 0.5rem 0rem 0.5rem;
+        width: 96%;
+    }
+
+    #home {
+        padding: 5px;
     }
 
     #root button{
@@ -343,6 +452,13 @@ body {
         font-size: 1rem;
     }
 
+    .task-form {
+        padding: 10px 11px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
     .task-form form {
         display: flex;
         flex-direction: row;
@@ -352,8 +468,57 @@ body {
         gap: 10px;
     }
 
+    .task-title-3dIcon-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .task-title-container{
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .task-title-container h3 {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .task-title{
+        font-size: 0.8rem;
+    }
+
+    .task-text{
+        font-size: 0.6rem;
+        font-weight: 600;
+    }
+
+    .task-card{
+        height: 373px;
+    }
+
     #text {
         width: 100%;
+        padding: 4px 70px;
+    }
+
+    .icon-3d{
+        width: 70px;  
+        height: 70px;  
+        background: linear-gradient(135deg, #e3ebf6 0%, #d4e2f3 100%);
+        /* background: linear-gradient(135deg, #e3ebf6 0%, #d4e2f3 100%); */
+        border-radius: 62% 38% 46% 54% / 60% 44% 56% 40%;    
+        transform: rotate(-15deg);
+    }
+
+    .icon-3d img{
+        width: 60px;
+        height: 60px;
+        /* object-fit: contain; */
+        object-fit: fill;
+        border-radius: 12px;
     }
 
     #priority-dropdown{
@@ -366,7 +531,7 @@ body {
 
     #un-list {
         width: 100%;
-        height: 350px;
+        height: 100%;
         overflow-y: auto;
         overflow-x: auto;
         scroll-behavior: smooth;
@@ -402,8 +567,12 @@ body {
         font-size: 0.7rem;
     }
 
+    #completed-container {
+        padding: 5px;
+    }
+
     #completed {
-        width: 100%x;
+        width: 100%;
     }
 
     #cmplt-ul {
@@ -425,5 +594,21 @@ body {
 
     #cmplt-text {
         font-size: 0.8rem;
+    }
+
+    #edit-container {
+        margin: 20px 10px;
+    }
+
+    #edit-text{
+        width: 90%;
+    }
+
+    #edit-input-container {
+        flex-wrap: wrap;
+    }
+
+    #edit-btns-container {
+
     }
 }

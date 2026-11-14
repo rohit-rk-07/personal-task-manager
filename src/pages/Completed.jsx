@@ -21,20 +21,22 @@ export default function Completed() {
   }
 
   return (
-    <div id='completed'>
-      <ul id='cmplt-ul'>
-        {
-          todoList.map( todo => (
-            <li id="cmplt-li" key={todo.id}>
-              <span id="cmplt-span">
-              <input id='cmplt-check' type="checkbox" checked={todo.completed} onChange={()=>completeTask(todo.id)}/>
-              <p id='cmplt-text'>{todo.text}</p>
-              </span>
-              <button onClick={()=>deleteTask(todo.id)}>Delete</button>
-            </li>
-          ))
-        }
-      </ul>
+    <div id="completed-container">
+      <div id='completed'>
+        <ul id='cmplt-ul'>
+          {
+            todoList.map( todo => (
+              <li id="cmplt-li" key={todo.id}>
+                <span id="cmplt-span">
+                <input id='cmplt-check' type="checkbox" checked={todo.completed} onChange={()=>completeTask(todo.id)}/>
+                <p id='cmplt-text'>{todo.text}</p>
+                </span>
+                <button onClick={()=>deleteTask(todo.id)}>Delete</button>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
     </div>
   )
 }

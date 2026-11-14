@@ -23,18 +23,20 @@ export default function EditTask({ todo, onSave, onClose }) {
     
 
   return (
-    <div style={modalOverlayStyle}>
+    <div style={modalOverlayStyle} id="edit-container">
         <div style={modalContentStyle}>
             <h3 id="edit-title">Edit Task</h3>
 
             <form action="" onSubmit={handleSubmit}>
                 <div id="edit-input-container">
+                <div id="edit-text-container">
                 <input 
                 id="edit-text"
                 type="text" 
                 value={editText} 
                 onChange={ (e) => setEditText(e.target.value)}
                 />
+                </div>
 
                 <select
                 id="edit-priority" 
