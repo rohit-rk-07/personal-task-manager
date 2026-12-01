@@ -525,7 +525,7 @@ i{
     }
 
     .task-card{
-        height: 540px;
+        height: 580px;
     }
 
     #text {
@@ -613,7 +613,7 @@ i{
 
     #completed-container {
         padding: 5px;
-        height: 88vh;
+        height: 95vh;
     }
 
     #completed {
