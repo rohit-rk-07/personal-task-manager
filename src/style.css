@@ -470,7 +470,6 @@ i{
 
     #home {
         padding: 5px;
-        height: 100vh;
     }
 
     #root button{
@@ -614,7 +613,7 @@ i{
 
     #completed-container {
         padding: 5px;
-        height: 100vh;
+        height: 90vh;
     }
 
     #completed {
