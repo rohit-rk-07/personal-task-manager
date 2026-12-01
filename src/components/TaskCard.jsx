@@ -57,8 +57,12 @@ export default function TaskCard() {
             </span>
 
             <span id="span-2">
-              <button onClick={() => setEditingTodo(todo)}>Edit</button>
-              <button onClick={() => deleteTask(todo.id)}>Delete</button>
+              <button className="edit-btn" onClick={() => setEditingTodo(todo)}>
+                Edit
+              </button>
+              <button className="dlt-btn" onClick={() => deleteTask(todo.id)}>
+                Delete
+              </button>
             </span>
           </li>
         ))}

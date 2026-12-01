@@ -191,6 +191,7 @@ i{
     background-color: #fff;
     background: linear-gradient(135deg, #f3f6fa 0%, #e7edf6 100%100%);
     border-radius: 17px;
+    border: 1px solid #b1c3d5;
     margin-top: 6px;
     padding: 10px 10px;
 }
@@ -265,31 +266,47 @@ i{
 }
 
 .priority-box.High{
-    color: #000;
+    color: #ff2930;
     /* background-color: #ff8084; */
-    border: 3px solid #ff474c;
+    /* border: 3px solid #ff474c; */
+    background-color: #ffbabd;
     border-radius: 50px;
     padding: 0px 6px
 }
 
 .priority-box.Medium{
-    color: #000;
+    color: #ff6d18;
     /* background-color: #ff8084; */
-    border: 3px solid #fdaa48;
+    background-color: #ffd3a0;
+    /* border: 3px solid #fdaa48; */
     border-radius: 50px;
     padding: 0px 6px
 }
 
 .priority-box.Low{
-    color: #000;
+    color: #166534;
+    background-color: #74d295;
     /* background-color: #ff8084; */
-    border: 3px solid #41dc8e;
+    /* background-color:#7cd4a8; */
+    /* border: 3px solid #41dc8e; */
     border-radius: 50px;
     padding: 0px 6px
 }
 
 .todo-date {
     color: #555;
+}
+
+.edit-btn {
+    background-color: #F1F5F9;
+    color: #334155;
+    border: 1px solid #b7b7b7;
+}
+
+.dlt-btn {
+    color: #991B1B;
+    background-color: #FECACA;
+    border: 1px solid #b7b7b7;
 }
 
 #edit-input-container {
@@ -367,20 +384,32 @@ i{
 
 #completed-container {
     width: 100%;
-    background-color: #E3E3E3;
-    border: 1px solid #999;
-    border-radius: 11px;
+    /* background-color: #555; */
+    /* border: 1px solid #999; */
+    /* border-radius: 11px; */
 }
 
 #completed {
-    background-color: #fff;
-    border: 1px solid #999;
+    background: linear-gradient(135deg, #f3f6fa 0%, #e7edf6 100% 100%);
     border-radius: 11px;
-    /* padding: 1rem; */
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: 10px;
+}
+
+.completed-title {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 5px;
+    background-color: #fff;
+    width: 98%;
+    border-radius: 13px;
+    padding: 5px 15px;
 }
 
 #cmplt-ul {
@@ -491,12 +520,12 @@ i{
     }
 
     .task-text{
-        font-size: 0.6rem;
+        font-size: 0.8rem;
         font-weight: 600;
     }
 
     .task-card{
-        height: 373px;
+        height: 500px;
     }
 
     #text {
@@ -535,6 +564,7 @@ i{
         overflow-y: auto;
         overflow-x: auto;
         scroll-behavior: smooth;
+        padding: 1px 5px;
     }
 
     .task-card li{
@@ -542,6 +572,10 @@ i{
         flex: 0 0 auto;
         width: 600px;
         gap: 10px;
+        background-color: #ffffff;
+        margin: 3px 0px;
+        padding: 8px 9px;
+        border-radius: 10px;
     }
 
     /* #span-1{
@@ -563,16 +597,30 @@ i{
         font-size: 0.7rem;
     }
 
+    .priority-box.Medium {
+        font-size: 0.7rem;
+    }
+
+    .priority-box.Low {
+        font-size: 0.7rem;
+    }
+
     .todo-date{
         font-size: 0.7rem;
     }
 
+
+
     #completed-container {
         padding: 5px;
+        height: 90vh;
     }
 
     #completed {
         width: 100%;
+        background-color: none;
+        border: 1px solid #b1c3d5;
+        border-radius: 17px;
     }
 
     #cmplt-ul {
@@ -580,12 +628,25 @@ i{
         flex-wrap: nowrap;
         width: 100%;
         overflow-y: hidden;
+        border: none;
+        margin-bottom: 3px;
     }
 
     #cmplt-li {
         flex: 0 0 auto;
-        /* width: 600px; */
         gap: 20px;
+        background-color: #fff;
+        margin: 3px;
+        width: 95%;
+        border-radius: 13px;
+    }
+
+    .cmplt-h3 {
+        font-size: 18px;
+    }
+
+    .cmplt-p {
+        font-size: 0.8rem;
     }
 
     #cmplt-span {
